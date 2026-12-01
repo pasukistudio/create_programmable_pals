@@ -1,25 +1,17 @@
+# Create: Programmable Pals
 
-Installation information
-=======
+A Create addon for NeoForge 1.21.1. Craft helper pals, program them on tapes and let them follow your instructions.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+- Move and turn, check blocks and items, fight
+- Function tapes for Bool, Int, Float, String and Void
+- Put tapes inside other tapes for bigger programs
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-programmable-pals) · [Modrinth](https://modrinth.com/mod/create-programmable-pals)
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+Requires [Create](https://www.curseforge.com/minecraft/mc-mods/create). Feedback and bugs: open an issue or join the [Discord](https://discord.gg/9y97PyeD6s).
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## Build
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+```bash
+./gradlew build
+```
